@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+}
+
+.contenedor{
+    padding: 40px;
+}
+
+.contenedor h1{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #060b1f;
+    font-size: 40px;
+}
+
+#listaProductos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card-producto{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card-producto:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card-top{
+    background: linear-gradient(135deg, #060b1f, #0d1b45);
+    padding: 20px;
+    color: white;
+}
+
+.categoria{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.card-contenido{
+    padding: 20px;
+}
+
+.card-contenido h2{
+    margin-top: 0;
+    color: #060b1f;
+}
+
+.descripcion{
+    color: #666;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.precio{
+    font-size: 28px;
+    font-weight: bold;
+    color: green;
+    margin: 20px 0;
+}
+
+.stock{
+    background: #e8f5e9;
+    color: green;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}

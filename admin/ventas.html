@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ventas</title>
+
+    <link rel="stylesheet" href="./css/admin.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="./css/ventas.css">
+
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="contenedor-admin">
+
+        <div id="sidebar"></div>
+
+        <main class="contenido">
+
+            <h1>CRUD VENTAS</h1>
+
+            <form id="venta-form">
+
+                <input type="hidden" id="id_venta">
+
+                <input type="date"
+                       id="fecha_venta"
+                       required>
+
+                <input type="text"
+                       id="metodo_pago"
+                       placeholder="Método de pago"
+                       required>
+
+                <select id="id_cliente" required>
+                    <option value="">Seleccionar cliente</option>
+                </select>
+
+                <select id="id_empleado" required>
+                    <option value="">Seleccionar empleado</option>
+                </select>
+
+                <select id="id_producto" required>
+                    <option value="">Seleccionar producto</option>
+                </select>
+
+                <button type="submit">
+                    Guardar
+                </button>
+
+            </form>
+
+            <hr>
+
+            <div id="lista-ventas"></div>
+
+        </main>
+
+    </div>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/ventas.js"></script>
+
+</body>
+</html>

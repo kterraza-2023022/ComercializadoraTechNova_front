@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Empleados</title>
+
+    <link rel="stylesheet" href="./css/admin.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="./css/empleados.css">
+
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="contenedor-admin">
+
+        <div id="sidebar"></div>
+
+        <main class="contenido">
+
+            <h1>CRUD EMPLEADOS</h1>
+
+            <form id="empleado-form">
+
+                <input type="hidden" id="id">
+
+                <input type="text"
+                       id="puesto"
+                       placeholder="Puesto"
+                       required>
+
+                <input type="text"
+                       id="nombre"
+                       placeholder="Nombre"
+                       required>
+
+                <input type="text"
+                       id="telefono"
+                       placeholder="Teléfono"
+                       required>
+
+                <input type="email"
+                       id="correo"
+                       placeholder="Correo"
+                       required>
+
+                <input type="date"
+                       id="fecha_contratacion"
+                       required>
+
+                <input type="text"
+                       id="departamento"
+                       placeholder="Departamento"
+                       required>
+
+                <input type="text"
+                       id="estado"
+                       placeholder="Estado (activo/inactivo)"
+                       required>
+
+                <button type="submit">
+                    Guardar
+                </button>
+
+            </form>
+
+            <hr>
+
+            <div id="lista-empleados"></div>
+
+        </main>
+
+    </div>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/empleados.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+body{
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.contenedor-admin{
+    display: flex;
+}
+
+.contenido{
+    flex: 1;
+    padding: 30px;
+}
+
+#cliente-form{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#cliente-form input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 180px;
+}
+
+#cliente-form button{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #060b1f;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#cliente-form button:hover{
+    background: #0d1b45;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+table thead{
+    background: #060b1f;
+    color: white;
+}
+
+table th{
+    padding: 15px;
+    text-align: left;
+}
+
+table td{
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+table tbody tr:hover{
+    background: #f1f5ff;
+}
+
+table button{
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+table button:first-of-type{
+    background: #007bff;
+    color: white;
+}
+
+table button:first-of-type:hover{
+    background: #0056b3;
+}
+
+table button:last-of-type{
+    background: #dc3545;
+    color: white;
+}
+
+table button:last-of-type:hover{
+    background: #a71d2a;
+}

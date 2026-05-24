@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRUD CLIENTES</title>
+
+    <link rel="stylesheet" href="./css/admin.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="./css/clientes.css">
+
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="contenedor-admin">
+
+        <div id="sidebar"></div>
+
+        <main class="contenido">
+
+            <h1>CRUD CLIENTES</h1>
+
+            <form id="cliente-form">
+
+                <input type="hidden" id="cliente-id">
+
+                <input type="text"
+                       id="nit"
+                       placeholder="NIT"
+                       required>
+
+                <input type="text"
+                       id="nombre"
+                       placeholder="Nombre"
+                       required>
+
+                <input type="email"
+                       id="correo"
+                       placeholder="Correo">
+
+                <input type="text"
+                       id="telefono"
+                       placeholder="Teléfono">
+
+                <button type="submit"
+                        id="btn-guardar">
+
+                    Guardar
+
+                </button>
+
+            </form>
+
+            <hr>
+
+            <table border="1">
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>NIT</th>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabla-clientes"></tbody>
+
+            </table>
+
+        </main>
+
+    </div>
+
+    <script src="../assets/js/clientes.js"></script>
+    <script src="../assets/js/app.js"></script>
+
+</body>
+</html>

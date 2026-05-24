@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos</title>
+
+    <link rel="stylesheet" href="./css/admin.css">
+    <link rel="stylesheet" href="../assets/css/navbar.css">
+    <link rel="stylesheet" href="./css/productos.css">
+
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="contenedor-admin">
+
+        <div id="sidebar"></div>
+
+        <main class="contenido">
+
+            <h1>CRUD PRODUCTOS</h1>
+
+            <form id="producto-form">
+
+                <input type="hidden" id="id_producto">
+
+                <input type="text"
+                       id="nombre"
+                       placeholder="Nombre"
+                       required>
+
+                <input type="text"
+                       id="descripcion"
+                       placeholder="Descripción"
+                       required>
+
+                <input type="number"
+                       id="precio"
+                       placeholder="Precio"
+                       required>
+
+                <input type="number"
+                       id="stock"
+                       placeholder="Stock"
+                       required>
+
+                <input type="text"
+                       id="categoria"
+                       placeholder="Categoría"
+                       required>
+
+                <button type="submit">
+                    Guardar
+                </button>
+
+            </form>
+
+            <hr>
+
+            <div id="lista-productos"></div>
+
+        </main>
+
+    </div>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/productos.js"></script>
+
+</body>
+</html>

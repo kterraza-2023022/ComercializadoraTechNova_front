@@ -1,0 +1,112 @@
+body{
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.contenedor-admin{
+    display: flex;
+}
+
+.contenido{
+    flex: 1;
+    padding: 30px;
+}
+
+#producto-form{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#producto-form input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 180px;
+}
+
+#producto-form button{
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #060b1f;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#producto-form button:hover{
+    background: #0d1b45;
+}
+
+#lista-productos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card-producto{
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card-producto:hover{
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-producto h2{
+    color: #060b1f;
+    margin-bottom: 10px;
+}
+
+.card-producto p{
+    margin: 8px 0;
+    color: #555;
+}
+
+.precio{
+    color: green !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-producto button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.card-producto button:first-of-type{
+    background: #007bff;
+    color: white;
+}
+
+.card-producto button:first-of-type:hover{
+    background: #0056b3;
+}
+
+.card-producto button:last-of-type{
+    background: #dc3545;
+    color: white;
+}
+
+.card-producto button:last-of-type:hover{
+    background: #a71d2a;
+}
